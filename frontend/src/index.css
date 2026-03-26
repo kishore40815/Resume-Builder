@@ -1,0 +1,287 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Serif+4:wght@500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Manrope", sans-serif;
+  background:
+    radial-gradient(circle at 14% 18%, rgba(56, 189, 248, 0.18), transparent 30%),
+    radial-gradient(circle at 82% 16%, rgba(139, 92, 246, 0.20), transparent 34%),
+    linear-gradient(145deg, #050816 0%, #0b1020 55%, #090f1b 100%);
+  color: #e2e8f0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Source Serif 4", serif;
+}
+
+.glass-card {
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(15, 23, 42, 0.58);
+  backdrop-filter: blur(16px);
+}
+
+.resume-template {
+  font-family: "Times New Roman", "Source Serif 4", serif;
+  color: #111827;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: auto;
+}
+
+.resume-page {
+  width: 210mm;
+  min-height: 297mm;
+  box-sizing: border-box;
+  border: 1px solid #4b5563;
+  padding: 11mm 10mm;
+  background: #fff;
+  margin: 0 auto;
+}
+
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.resume-header p {
+  margin: 0 0 5px;
+  font-size: 12pt;
+  line-height: 1.3;
+}
+
+.resume-photo-box {
+  width: 32mm;
+  min-width: 32mm;
+  height: 40mm;
+  border: 1px solid #4b5563;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6;
+}
+
+.resume-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.resume-photo-placeholder {
+  font-size: 10pt;
+  color: #4b5563;
+  letter-spacing: 0.08em;
+}
+
+.resume-divider {
+  margin: 10px 0 12px;
+  border-top: 1.5px solid #111827;
+}
+
+.resume-block {
+  margin-bottom: 11px;
+}
+
+.resume-section-box {
+  border: none;
+  padding: 0;
+}
+
+.resume-page h3 {
+  margin: 0 0 5px;
+  font-size: 12.5pt;
+  line-height: 1.15;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.resume-page p,
+.resume-page li,
+.resume-page td,
+.resume-page th {
+  font-size: 11pt;
+  line-height: 1.42;
+}
+
+.resume-list,
+.resume-sublist {
+  margin: 0;
+  padding-left: 15px;
+  list-style: none;
+}
+
+.resume-list li,
+.resume-sublist li {
+  position: relative;
+  margin: 0 0 3px;
+  padding-left: 15px;
+}
+
+.resume-list li::before {
+  content: "❖";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 9.5pt;
+}
+
+.resume-sublist li::before {
+  content: "•";
+  position: absolute;
+  left: 2px;
+  top: 0;
+  font-size: 11pt;
+}
+
+.resume-page table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.resume-page table,
+.resume-page th,
+.resume-page td {
+  border: 1px solid #4b5563;
+}
+
+.resume-page th,
+.resume-page td {
+  padding: 4.2px 5px;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.resume-page th {
+  font-weight: 700;
+}
+
+.resume-project-item {
+  margin-bottom: 6px;
+}
+
+.resume-project-title {
+  margin: 0 0 2px;
+  text-decoration: underline;
+}
+
+.resume-education-table .col-degree {
+  width: 27%;
+}
+
+.resume-education-table .col-school {
+  width: 35%;
+}
+
+.resume-education-table .col-score {
+  width: 20%;
+}
+
+.resume-education-table .col-year {
+  width: 18%;
+}
+
+.align-center {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.resume-link {
+  color: #1d4ed8;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.resume-signature-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 8px;
+  padding-top: 5px;
+  border-top: 1px solid #9ca3af;
+}
+
+.resume-signature-row p {
+  margin: 0;
+}
+
+.avoid-break {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #111827;
+  }
+
+  .resume-template {
+    display: block;
+    overflow: visible;
+  }
+
+  .resume-page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0;
+    box-shadow: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .resume-page {
+    width: min(100%, 210mm);
+    min-height: auto;
+    padding: 14px;
+  }
+
+  .resume-page h3 {
+    font-size: 15px;
+  }
+
+  .resume-page p,
+  .resume-page li,
+  .resume-page td,
+  .resume-page th {
+    font-size: 13px;
+  }
+
+  .resume-signature-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rise-in {
+  animation: riseIn 0.45s ease-out forwards;
+}

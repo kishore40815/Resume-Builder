@@ -1,0 +1,25 @@
+{
+  "name": "Aarav Sharma",
+  "email": "aarav.sharma@example.com",
+  "degree": "B.Tech in Computer Science",
+  "skills": ["Python", "FastAPI", "React", "MongoDB", "Docker"],
+  "projects": [
+    {
+      "title": "Smart Task Planner",
+      "description": "Built a task planning app with NLP reminders, reducing missed deadlines by 35% among beta users."
+    },
+    {
+      "title": "Campus Placement Portal",
+      "description": "Developed an end-to-end recruitment portal for 1,000+ students with role-based dashboards and analytics."
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineering Intern",
+      "company": "Innotech Labs",
+      "duration": "Jun 2025 - Aug 2025",
+      "description": "Implemented API performance improvements that reduced average response latency by 28%."
+    }
+  ],
+  "career_interests": "Full stack development, backend APIs, and AI-driven products"
+}
